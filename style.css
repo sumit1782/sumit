@@ -1,0 +1,197 @@
+body{
+margin:0;
+font-family:Georgia, serif;
+text-align:center;
+background:#ffd6e7;
+overflow-x:hidden;
+}
+
+/* Invitation Card */
+
+.card{
+
+background:rgba(255,255,255,0.7);
+padding:40px;
+border-radius:25px;
+max-width:500px;
+margin:60px auto;
+box-shadow:0 0 30px rgba(0,0,0,0.2);
+
+}
+
+h1{
+font-size:55px;
+color:#8b2e2e;
+}
+
+h2{
+color:#6e3b3b;
+}
+
+h3{
+color:#a33a3a;
+}
+
+/* Candle 1 */
+
+.candle{
+
+font-size:100px;
+color:#ff4da6;
+margin:10px;
+
+}
+
+/* Details */
+
+.details{
+
+display:flex;
+justify-content:space-between;
+margin-top:20px;
+font-size:18px;
+
+}
+
+/* Button */
+
+button{
+
+margin-top:25px;
+padding:12px 25px;
+border:none;
+background:#ff66b2;
+color:white;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+
+}
+
+button:hover
+
+/* Butterflies */
+
+.butterfly{
+
+position:absolute;
+font-size:30px;
+animation:fly 8s infinite;
+
+}
+
+.b1{left:10%;top:20%;}
+.b2{left:70%;top:30%;animation-delay:2s;}
+.b3{left:40%;top:60%;animation-delay:4s;}
+
+@keyframes fly{
+
+0%{transform:translateY(0)}
+50%{transform:translateY(-40px)}
+100%{transform:translateY(0)}
+
+}
+
+/* Balloons */
+
+.balloon{
+
+width:60px;
+height:80px;
+border-radius:50%;
+position:absolute;
+bottom:-100px;
+animation:float 10s infinite;
+
+}
+
+.balloon1{
+background:#ff66b2;
+left:20%;
+}
+
+.balloon2{
+background:#ff99cc;
+left:50%;
+animation-delay:3s;
+}
+
+.balloon3{
+background:#ff4da6;
+left:80%;
+animation-delay:6s;
+}
+
+@keyframes float{
+
+0%{transform:translateY(0)}
+100%{transform:translateY(-120vh)}
+
+}
+
+/* Confetti */
+
+.confetti{
+
+width:10px;
+height:10px;
+position:absolute;
+animation:fall 4s linear forwards;
+
+}
+
+@keyframes fall{
+
+0%{transform:translateY(0) rotate(0deg)}
+100%{transform:translateY(100vh) rotate(720deg)}
+
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+.card{
+width:90%;
+padding:20px;
+}
+
+.details{
+flex-direction:column;
+gap:10px;
+}
+
+h1{
+font-size:40px;
+}
+
+    .img{
+width:180px;
+height:180px;
+object-fit:cover;
+border-radius:50%;
+margin:15px 0;
+border:5px solid white;
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+@media(max-width:600px){
+
+.img{
+width:130px;
+height:130px;
+}
+
+}
+.candle{
+font-size:70px;
+}
+.birthday-img{
+width:180px;
+height:180px;
+object-fit:cover;
+border-radius:50%;
+margin:15px 0;
+border:5px solid white;
+box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+}
